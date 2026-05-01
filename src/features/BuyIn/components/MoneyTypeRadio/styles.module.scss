@@ -1,0 +1,16 @@
+.money_type_radio {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 12px;
+
+    .money_type_radio__wrap {
+        display: flex;
+        align-items: center;
+        gap: 3px;
+    }
+
+    .money_type_radio__text {
+        font-size: 14px;
+        font-weight: 400;
+    }
+}
